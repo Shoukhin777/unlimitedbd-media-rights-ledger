@@ -1,0 +1,9 @@
+# UnlimitedBD Media Rights Ledger
+
+> Check whether each declared video, image, music or voice asset has explicit usage evidence for the planned distribution scope.
+
+- [README](README.md): usage, example and limitations.
+- [Metadata](project-metadata.json): discovery and integration contract.
+- [Core](core.py): offline audit function.
+
+Administrative evidence checklist, not legal advice or proof of ownership. Does not determine fair use, validate licenses or scrape third-party assets.

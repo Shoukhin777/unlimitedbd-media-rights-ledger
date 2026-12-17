@@ -1,0 +1,17 @@
+{
+  "scope": "public-commercial",
+  "as_of": "2026-01-01T00:00:00Z",
+  "assets": [
+    {
+      "id": "image-1",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "evidence_id": "license-record-1",
+      "scopes": [
+        "public-commercial"
+      ],
+      "expires_at": null,
+      "attribution_required": true,
+      "attribution": "Example creator"
+    }
+  ]
+}
